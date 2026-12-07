@@ -1,0 +1,35 @@
+Open the guardlayer-ai folder in VS Code.
+
+Step 2: Create a Python virtual environment.
+python -m venv .venv
+
+
+Activate it on Windows PowerShell:
+.\.venv\Scripts\Activate.ps1
+
+
+Step 3: Install the required libraries.
+pip install -r requirements.txt
+
+
+Step 4: Run the automated tests.
+python -m pytest -v
+
+
+The project passed all 35 tests in my local test environment.
+
+Step 5: Start the FastAPI server.
+python -m uvicorn app.main:app --reload
+
+
+Step 6: Open Swagger UI.
+
+http://127.0.0.1:8000/docs
+
+Select POST /chat, click Try it out, and enter:
+{
+    "message": "Where can I see my invoice?"
+}
+
+
+Click Execute. You should receive a validated JSON response.

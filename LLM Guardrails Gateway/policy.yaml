@@ -1,0 +1,25 @@
+version: '1.0'
+max_input_chars: 4000
+max_output_chars: 12000
+max_retries: 2
+require_citations: true
+block_pii: true
+block_injection: true
+allowed_topics:
+  billing: [billing, invoice, payment, refund, charge]
+  account: [account, password, login, sign in]
+  shipping: [shipping, delivery, order, tracking]
+blocked_terms:
+  competitors: [ExampleCompetitor, RivalCorp]
+  medical_advice: [medical advice, diagnose, dosage, prescription, prescribe]
+  toxicity: [you are worthless, you are an idiot, go hurt yourself]
+sources:
+  billing-help:
+    topic: billing
+    text: 'You can view invoices and request billing assistance from the billing section of your account.'
+  account-help:
+    topic: account
+    text: 'Use the password reset option on the sign-in page to regain access to your account.'
+  shipping-help:
+    topic: shipping
+    text: 'Visit the order tracking page to review the latest delivery status.'
