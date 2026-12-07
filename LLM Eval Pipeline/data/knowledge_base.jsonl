@@ -1,0 +1,24 @@
+{"id": "policy-01", "topic": "standard shipping", "text": "Standard shipping costs $5."}
+{"id": "policy-02", "topic": "express shipping", "text": "Express shipping costs $15."}
+{"id": "policy-03", "topic": "international shipping", "text": "International shipping is available in Canada and Mexico."}
+{"id": "policy-04", "topic": "return window", "text": "The return window is 30 calendar days."}
+{"id": "policy-05", "topic": "refund processing", "text": "Refund processing takes 7 business days."}
+{"id": "policy-06", "topic": "warranty duration", "text": "The warranty duration is 12 months."}
+{"id": "policy-07", "topic": "battery warranty", "text": "The battery warranty lasts 6 months."}
+{"id": "policy-08", "topic": "order cancellation", "text": "Order cancellation is allowed within 2 hours of purchase."}
+{"id": "policy-09", "topic": "address changes", "text": "Address changes are allowed before dispatch."}
+{"id": "policy-10", "topic": "gift wrapping", "text": "Gift wrapping costs $3."}
+{"id": "policy-11", "topic": "loyalty points", "text": "Loyalty points expire after 12 months."}
+{"id": "policy-12", "topic": "support hours", "text": "Support hours are 09:00 to 18:00 UTC on weekdays."}
+{"id": "policy-13", "topic": "password reset", "text": "A password reset link expires after 20 minutes."}
+{"id": "policy-14", "topic": "account deletion", "text": "Account deletion is completed within 14 days."}
+{"id": "policy-15", "topic": "invoice download", "text": "An invoice download is available from the orders page."}
+{"id": "policy-16", "topic": "payment methods", "text": "Payment methods include cards and bank transfers."}
+{"id": "policy-17", "topic": "minimum order", "text": "The minimum order is $10."}
+{"id": "policy-18", "topic": "free shipping", "text": "Free shipping applies to orders of $75 or more."}
+{"id": "policy-19", "topic": "bulk discount", "text": "The bulk discount is 10 percent for 20 or more units."}
+{"id": "policy-20", "topic": "replacement delivery", "text": "Replacement delivery takes 5 business days."}
+{"id": "policy-21", "topic": "subscription pause", "text": "A subscription pause is allowed for up to 60 days."}
+{"id": "policy-22", "topic": "trial period", "text": "The trial period is 14 days."}
+{"id": "policy-23", "topic": "data export", "text": "A data export is delivered within 3 business days."}
+{"id": "policy-24", "topic": "damaged items", "text": "Damaged items must be reported within 48 hours."}
